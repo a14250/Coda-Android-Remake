@@ -5,6 +5,16 @@
 > 当前版本：**0.9.9**
 > 包名 `dev.coda.remake`　桌面名「Coda 复刻版」　minSdk 26 / targetSdk 35
 
+## 截图
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.jpg" width="250"><br><sub>首页 · 榜单与迷你播放条</sub></td>
+    <td align="center"><img src="docs/screenshots/player.jpg" width="250"><br><sub>正在播放 · 封面取色与歌词</sub></td>
+    <td align="center"><img src="docs/screenshots/sources.jpg" width="250"><br><sub>设置 · 音源与下载</sub></td>
+  </tr>
+</table>
+
 ## 特性
 
 - **插件化音源**：沿用 Coda 插件规范（`coda.*` 运行时 API、`auth@1`、`search@1`、`playback.audio` 等能力），每个插件跑在独立 JS 沙箱里，可安装、停用、卸载、切换当前音源。
